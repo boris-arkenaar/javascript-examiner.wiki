@@ -1,3 +1,5 @@
+[Javascript Examiner](https://raw.githubusercontent.com/wiki/Slotkenov/javascript-examiner/images/app.jpg)
+
 The Javascript Examiner runs on a free version of
 [Heroku](https://www.heroku.com/) at the moment.
 Heroku puts the server to sleep when no request has been made for an hour.

@@ -3,6 +3,8 @@ You will see a list of exercises with links to the page for each them
 on which you can find out all about the exrcise
 and submit your solution to it.
 
+[Exercises](https://raw.githubusercontent.com/wiki/Slotkenov/javascript-examiner/images/exercises.jpg)
+
 For tutors an edit icon is also visible
 which will bring them to the page for editing an exercise.
 Besides that thoy have the option to create a new exercise.
@@ -59,6 +61,8 @@ will be displayed below the text editor.
 In case of a failing test reason for failing will be shown,
 along with an optional description of the tutor.
 
+[Functionality check failed](https://raw.githubusercontent.com/wiki/Slotkenov/javascript-examiner/images/functionality-check-failed.jpg)
+
 All the tests in the test suite need to be passed.
 Only then will it be useful to say something
 about the maintainability of the solution code.
@@ -75,6 +79,8 @@ to the results of this check on the solution provided by the tutor.
 All this information will be displayed below the text editor
 (below the results of the functionality check).
 
+[Maintainability check results](https://raw.githubusercontent.com/wiki/Slotkenov/javascript-examiner/images/maintainability-check-results.jpg)
+
 # Managing
 The tutor has the ability to edit existing exercises and create new ones.
 For each exercise a name and a description can be provided.
@@ -84,6 +90,8 @@ a model solution to the exercise,
 and a test suite that tests the functionality of a provided solution.
 
 ## Functions
+[Functions](https://raw.githubusercontent.com/wiki/Slotkenov/javascript-examiner/images/exercise-edit-functions.jpg)
+
 The API each solution for an exercise should provide
 can be configured by specifying a set of functions the solution should expose.
 Each function has a name and can have multiple arguments.

@@ -8,6 +8,8 @@ next to the email address of a user.
 You can delete a user by first gonig to the edit page,
 and then clicking on the `DELETE USER` button.
 
+[Edit user](https://raw.githubusercontent.com/wiki/Slotkenov/javascript-examiner/images/user-edit.jpg)
+
 # Default users
 On a fresh install two users are available: `tutor` and `student`.
 These names will function as their email address and their password.
