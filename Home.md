@@ -1,4 +1,4 @@
-[Javascript Examiner](https://raw.githubusercontent.com/wiki/Slotkenov/javascript-examiner/images/app.jpg)
+![Javascript Examiner](https://raw.githubusercontent.com/wiki/Slotkenov/javascript-examiner/images/app.jpg)
 
 The Javascript Examiner runs on a free version of
 [Heroku](https://www.heroku.com/) at the moment.

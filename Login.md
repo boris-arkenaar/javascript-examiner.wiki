@@ -1,7 +1,7 @@
 When you go to the Javascript Examiner you will be requested to log in.
 Existing users can provide their email address with corresponding password.
 
-[Log in screen](https://raw.githubusercontent.com/wiki/Slotkenov/javascript-examiner/images/login.jpg)
+![Log in screen](https://raw.githubusercontent.com/wiki/Slotkenov/javascript-examiner/images/login.jpg)
 
 A tutor can create a new user account for an email address.
 The new user will receive an email on that email address
