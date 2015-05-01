@@ -1,3 +1,15 @@
+**Test environment**: <http://javascript-examiner.herokuapp.com/>  
+**Submit issues**: [Here on GitHub](https://github.com/Slotkenov/javascript-examiner/issues)
+
+The Javascript Examiner is targeted at tutors and student
+teaching and learning the Javascript programming language.
+Where tutors would create exercises for their students.
+The goal of this application is to releave the tutor
+from the work of checking all the solutions of all of his students.
+The student will submit a solution to an exercise to the Javascript Examiner
+in stead of to his tutor.
+The application will then provide instant feedback to the student.
+
 ![Javascript Examiner](https://raw.githubusercontent.com/wiki/Slotkenov/javascript-examiner/images/app.jpg)
 
 The Javascript Examiner runs on a free version of
