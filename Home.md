@@ -1,7 +1,7 @@
 **Test environment**: <http://javascript-examiner.herokuapp.com/>  
 **Submit issues**: [Here on GitHub](https://github.com/Slotkenov/javascript-examiner/issues)
 
-# Contents of this wiki:
+# Contents of this wiki
 - Home
 - [Login](https://github.com/Slotkenov/javascript-examiner/wiki/Login)
 - [Exercises](https://github.com/Slotkenov/javascript-examiner/wiki/Exercises)
