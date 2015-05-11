@@ -1,6 +1,14 @@
 **Test environment**: <http://javascript-examiner.herokuapp.com/>  
 **Submit issues**: [Here on GitHub](https://github.com/Slotkenov/javascript-examiner/issues)
 
+# Contents of this wiki:
+- Home
+- [Login](https://github.com/Slotkenov/javascript-examiner/wiki/Login)
+- [Exercises](https://github.com/Slotkenov/javascript-examiner/wiki/Exercises)
+- [Users](https://github.com/Slotkenov/javascript-examiner/wiki/Users)
+- [User feedback](https://github.com/Slotkenov/javascript-examiner/wiki/User-feedback)
+
+# Introduction
 The Javascript Examiner is targeted at tutors and student
 teaching and learning the Javascript programming language.
 Where tutors would create exercises for their students.
